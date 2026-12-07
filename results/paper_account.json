@@ -1,6 +1,6 @@
 {
-  "utc": "2026-12-07T14:52:16",
-  "equity": "102421.04",
+  "utc": "2026-12-07T15:51:42",
+  "equity": "102160.83",
   "cash": "79355.31",
   "last_equity": "102455.48",
   "positions": [
@@ -9,36 +9,36 @@
       "qty": "357",
       "side": "long",
       "avg_entry_price": "13.91",
-      "current_price": "16.85",
-      "unrealized_pl": "1049.58",
-      "unrealized_plpc": "0.21136"
+      "current_price": "16.725",
+      "unrealized_pl": "1004.955",
+      "unrealized_plpc": "0.20237"
     },
     {
       "symbol": "OMER",
       "qty": "377",
       "side": "long",
       "avg_entry_price": "13.25",
-      "current_price": "14.67",
-      "unrealized_pl": "535.34",
-      "unrealized_plpc": "0.10717"
+      "current_price": "14.29",
+      "unrealized_pl": "392.08",
+      "unrealized_plpc": "0.07849"
     },
     {
       "symbol": "RRGB",
       "qty": "823",
       "side": "long",
       "avg_entry_price": "6.07",
-      "current_price": "6.255",
-      "unrealized_pl": "152.255",
-      "unrealized_plpc": "0.03048"
+      "current_price": "6.26",
+      "unrealized_pl": "156.37",
+      "unrealized_plpc": "0.0313"
     },
     {
       "symbol": "SA",
       "qty": "273",
       "side": "long",
       "avg_entry_price": "18.28",
-      "current_price": "23.34",
-      "unrealized_pl": "1381.38",
-      "unrealized_plpc": "0.27681"
+      "current_price": "23.06",
+      "unrealized_pl": "1304.94",
+      "unrealized_plpc": "0.26149"
     }
   ]
 }
