@@ -1,77 +1,77 @@
 {
-  "generated_utc": "2026-11-30T00:04:33",
+  "generated_utc": "2026-12-07T00:02:11",
   "years": 3,
   "method": "daily bars; entry at open; worst case if stop and target both touched; 0.05% cost per side",
   "stocks": {
     "gap_and_go": {
-      "trades": 1850,
-      "win_rate": 0.376,
-      "avg_return_pct": -0.297,
+      "trades": 1858,
+      "win_rate": 0.377,
+      "avg_return_pct": -0.299,
       "best_pct": 12.78,
       "worst_pct": -7.44,
-      "account_growth_pct_10pct_sizing": -42.93,
-      "max_drawdown_pct": 43.86,
-      "worst_losing_streak": 25
+      "account_growth_pct_10pct_sizing": -43.25,
+      "max_drawdown_pct": 44.78,
+      "worst_losing_streak": 20
     },
     "gap_fade": {
-      "trades": 446,
+      "trades": 448,
       "win_rate": 0.433,
       "avg_return_pct": 0.232,
       "best_pct": 12.55,
       "worst_pct": -10.91,
-      "account_growth_pct_10pct_sizing": 10.53,
-      "max_drawdown_pct": 5.19,
-      "worst_losing_streak": 10
-    },
-    "gapdown_bounce": {
-      "trades": 543,
-      "win_rate": 0.442,
-      "avg_return_pct": 0.445,
-      "best_pct": 14.71,
-      "worst_pct": -7.48,
-      "account_growth_pct_10pct_sizing": 26.64,
-      "max_drawdown_pct": 5.61,
+      "account_growth_pct_10pct_sizing": 10.61,
+      "max_drawdown_pct": 5.11,
       "worst_losing_streak": 8
     },
+    "gapdown_bounce": {
+      "trades": 546,
+      "win_rate": 0.436,
+      "avg_return_pct": 0.384,
+      "best_pct": 14.71,
+      "worst_pct": -7.48,
+      "account_growth_pct_10pct_sizing": 22.7,
+      "max_drawdown_pct": 4.53,
+      "worst_losing_streak": 10
+    },
     "insider_cluster_1day": {
-      "trades": 258,
-      "win_rate": 0.446,
-      "avg_return_pct": -0.237,
+      "trades": 262,
+      "win_rate": 0.439,
+      "avg_return_pct": -0.25,
       "best_pct": 7.87,
       "worst_pct": -4.97,
-      "account_growth_pct_10pct_sizing": -5.96,
-      "max_drawdown_pct": 8.22,
+      "account_growth_pct_10pct_sizing": -6.38,
+      "max_drawdown_pct": 8.14,
       "worst_losing_streak": 7
     },
     "insider_cluster_5day": {
-      "trades": 247,
-      "win_rate": 0.364,
-      "avg_return_pct": -0.892,
-      "best_pct": 10.77,
+      "trades": 259,
+      "win_rate": 0.367,
+      "avg_return_pct": -0.885,
+      "best_pct": 12.5,
       "worst_pct": -10.12,
-      "account_growth_pct_10pct_sizing": -19.94,
-      "max_drawdown_pct": 21.55,
-      "worst_losing_streak": 20
+      "account_growth_pct_10pct_sizing": -20.68,
+      "max_drawdown_pct": 21.04,
+      "worst_losing_streak": 15
     },
     "gap_and_go + insiders bought (30d)": {
-      "trades": 141,
-      "win_rate": 0.44,
-      "avg_return_pct": -0.084,
+      "trades": 143,
+      "win_rate": 0.441,
+      "avg_return_pct": -0.082,
       "best_pct": 10.58,
       "worst_pct": -5.65,
-      "account_growth_pct_10pct_sizing": -1.26,
-      "max_drawdown_pct": 4.62,
-      "worst_losing_streak": 6
+      "account_growth_pct_10pct_sizing": -1.24,
+      "max_drawdown_pct": 3.66,
+      "worst_losing_streak": 8
     },
     "gap_and_go + no insider buying": {
-      "trades": 1709,
-      "win_rate": 0.37,
-      "avg_return_pct": -0.315,
+      "trades": 1715,
+      "win_rate": 0.371,
+      "avg_return_pct": -0.317,
       "best_pct": 12.78,
       "worst_pct": -7.44,
-      "account_growth_pct_10pct_sizing": -42.2,
-      "max_drawdown_pct": 43.2,
-      "worst_losing_streak": 21
+      "account_growth_pct_10pct_sizing": -42.54,
+      "max_drawdown_pct": 44.09,
+      "worst_losing_streak": 20
     },
     "gap_fade + insiders bought (30d)": {
       "trades": 29,
@@ -80,59 +80,59 @@
       "best_pct": 7.86,
       "worst_pct": -5.44,
       "account_growth_pct_10pct_sizing": -0.46,
-      "max_drawdown_pct": 2.89,
+      "max_drawdown_pct": 2.45,
       "worst_losing_streak": 5
     },
     "gap_fade + no insider buying": {
-      "trades": 417,
-      "win_rate": 0.429,
-      "avg_return_pct": 0.258,
+      "trades": 419,
+      "win_rate": 0.43,
+      "avg_return_pct": 0.259,
       "best_pct": 12.55,
       "worst_pct": -10.91,
-      "account_growth_pct_10pct_sizing": 11.04,
-      "max_drawdown_pct": 4.22,
-      "worst_losing_streak": 10
+      "account_growth_pct_10pct_sizing": 11.11,
+      "max_drawdown_pct": 4.84,
+      "worst_losing_streak": 8
     },
     "gapdown_bounce + insiders bought (30d)": {
-      "trades": 27,
-      "win_rate": 0.667,
-      "avg_return_pct": 2.45,
+      "trades": 29,
+      "win_rate": 0.655,
+      "avg_return_pct": 2.329,
       "best_pct": 9.31,
       "worst_pct": -4.81,
-      "account_growth_pct_10pct_sizing": 6.8,
+      "account_growth_pct_10pct_sizing": 6.95,
       "max_drawdown_pct": 0.92,
       "worst_losing_streak": 3
     },
     "gapdown_bounce + no insider buying": {
-      "trades": 516,
-      "win_rate": 0.43,
-      "avg_return_pct": 0.34,
+      "trades": 517,
+      "win_rate": 0.424,
+      "avg_return_pct": 0.275,
       "best_pct": 14.71,
       "worst_pct": -7.48,
-      "account_growth_pct_10pct_sizing": 18.58,
-      "max_drawdown_pct": 5.15,
+      "account_growth_pct_10pct_sizing": 14.73,
+      "max_drawdown_pct": 4.53,
       "worst_losing_streak": 10
     }
   },
   "crypto": {
     "momentum": {
-      "trades": 659,
-      "win_rate": 0.375,
-      "avg_return_pct": -0.561,
+      "trades": 660,
+      "win_rate": 0.374,
+      "avg_return_pct": -0.553,
       "best_pct": 14.18,
       "worst_pct": -9.7,
-      "account_growth_pct_10pct_sizing": -31.26,
-      "max_drawdown_pct": 34.19,
-      "worst_losing_streak": 11
+      "account_growth_pct_10pct_sizing": -30.91,
+      "max_drawdown_pct": 31.8,
+      "worst_losing_streak": 12
     },
     "reversal": {
-      "trades": 258,
-      "win_rate": 0.333,
-      "avg_return_pct": -1.224,
+      "trades": 267,
+      "win_rate": 0.326,
+      "avg_return_pct": -1.294,
       "best_pct": 17.54,
       "worst_pct": -11.01,
-      "account_growth_pct_10pct_sizing": -27.32,
-      "max_drawdown_pct": 28.21,
+      "account_growth_pct_10pct_sizing": -29.47,
+      "max_drawdown_pct": 29.72,
       "worst_losing_streak": 13
     }
   }
