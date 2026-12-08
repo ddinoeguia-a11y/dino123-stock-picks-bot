@@ -1,7 +1,17 @@
 {
-  "utc": "2026-12-08T14:39:51",
-  "equity": "101985.26",
-  "cash": "101985.26",
+  "utc": "2026-12-08T14:51:04",
+  "equity": "101951.77",
+  "cash": "97016.92",
   "last_equity": "101985.26",
-  "positions": []
+  "positions": [
+    {
+      "symbol": "COGT",
+      "qty": "197",
+      "side": "long",
+      "avg_entry_price": "25.22",
+      "current_price": "25.05",
+      "unrealized_pl": "-33.49",
+      "unrealized_plpc": "-0.00674"
+    }
+  ]
 }
