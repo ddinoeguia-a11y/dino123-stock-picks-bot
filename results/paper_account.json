@@ -1,6 +1,6 @@
 {
-  "utc": "2026-12-08T14:51:04",
-  "equity": "101951.77",
+  "utc": "2026-12-08T15:48:44",
+  "equity": "102228.56",
   "cash": "97016.92",
   "last_equity": "101985.26",
   "positions": [
@@ -9,9 +9,9 @@
       "qty": "197",
       "side": "long",
       "avg_entry_price": "25.22",
-      "current_price": "25.05",
-      "unrealized_pl": "-33.49",
-      "unrealized_plpc": "-0.00674"
+      "current_price": "26.455",
+      "unrealized_pl": "243.295",
+      "unrealized_plpc": "0.04897"
     }
   ]
 }
