@@ -1,6 +1,6 @@
 {
-  "utc": "2026-12-08T17:43:53",
-  "equity": "102433.74",
+  "utc": "2026-12-08T18:33:09",
+  "equity": "102389.22",
   "cash": "91920.17",
   "last_equity": "101985.26",
   "positions": [
@@ -9,18 +9,18 @@
       "qty": "978",
       "side": "long",
       "avg_entry_price": "5.1",
-      "current_price": "5.2379",
-      "unrealized_pl": "134.8662",
-      "unrealized_plpc": "0.02704"
+      "current_price": "5.28",
+      "unrealized_pl": "176.04",
+      "unrealized_plpc": "0.03529"
     },
     {
       "symbol": "COGT",
       "qty": "197",
       "side": "long",
       "avg_entry_price": "25.22",
-      "current_price": "27.365",
-      "unrealized_pl": "422.565",
-      "unrealized_plpc": "0.08505"
+      "current_price": "26.93",
+      "unrealized_pl": "336.87",
+      "unrealized_plpc": "0.0678"
     }
   ]
 }
