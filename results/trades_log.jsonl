@@ -18,3 +18,4 @@
 {"utc": "2026-12-07T20:43:28", "event": "close", "symbol": "OMER", "qty": "377", "unrealized_pl": "171.535", "reason": "end of day"}
 {"utc": "2026-12-07T20:43:28", "event": "close", "symbol": "RRGB", "qty": "823", "unrealized_pl": "37.035", "reason": "end of day"}
 {"utc": "2026-12-07T20:43:28", "event": "close", "symbol": "SA", "qty": "273", "unrealized_pl": "1430.52", "reason": "end of day"}
+{"utc": "2026-12-08T14:39:51", "event": "enter", "symbol": "COGT", "side": "buy", "qty": 197, "limit": 25.27, "target": 28.12, "stop": 23.77, "strategy": "gapdown_bounce", "order_id": "9961deea-ff16-4716-9ffb-889e18c4f813"}
