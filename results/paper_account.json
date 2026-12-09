@@ -1,26 +1,26 @@
 {
-  "utc": "2026-12-08T21:29:48",
-  "equity": "102211.77",
-  "cash": "91920.17",
-  "last_equity": "101985.26",
+  "utc": "2026-12-09T15:15:36",
+  "equity": "102515.73",
+  "cash": "91920.06",
+  "last_equity": "102225.74",
   "positions": [
     {
       "symbol": "CIGL",
       "qty": "978",
       "side": "long",
       "avg_entry_price": "5.1",
-      "current_price": "5.2597",
-      "unrealized_pl": "156.1866",
-      "unrealized_plpc": "0.03131"
+      "current_price": "5.3994",
+      "unrealized_pl": "292.8132",
+      "unrealized_plpc": "0.05871"
     },
     {
       "symbol": "COGT",
       "qty": "197",
       "side": "long",
       "avg_entry_price": "25.22",
-      "current_price": "26.13",
-      "unrealized_pl": "179.27",
-      "unrealized_plpc": "0.03608"
+      "current_price": "26.98",
+      "unrealized_pl": "346.72",
+      "unrealized_plpc": "0.06979"
     }
   ]
 }

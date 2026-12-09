@@ -21,3 +21,4 @@
 {"utc": "2026-12-08T14:39:51", "event": "enter", "symbol": "COGT", "side": "buy", "qty": 197, "limit": 25.27, "target": 28.12, "stop": 23.77, "strategy": "gapdown_bounce", "order_id": "9961deea-ff16-4716-9ffb-889e18c4f813"}
 {"utc": "2026-12-08T15:48:44", "event": "enter", "symbol": "CIGL", "side": "buy", "qty": 978, "limit": 5.11, "target": 6.69, "stop": 4.3, "strategy": "gapdown_bounce", "order_id": "e6776c7c-b0e9-41ab-aabe-9dcbf37a4eff"}
 {"utc": "2026-12-08T15:48:44", "event": "enter", "symbol": "RPGL", "side": "buy", "qty": 306, "limit": 16.3, "target": 16.95, "stop": 15.93, "strategy": "gapdown_bounce", "order_id": "b3d3a83e-8ed5-42ea-8040-8499907448e0"}
+{"utc": "2026-12-09T15:15:36", "event": "enter", "symbol": "MAMA", "side": "buy", "qty": 585, "limit": 8.54, "target": 9.27, "stop": 8.15, "strategy": "gapdown_bounce", "order_id": "91ea50ac-3ef0-4e9d-94f4-5e9fa46fa21e"}
