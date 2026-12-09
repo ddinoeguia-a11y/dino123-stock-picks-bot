@@ -1,7 +1,7 @@
 {
-  "utc": "2026-12-09T15:15:36",
-  "equity": "102515.73",
-  "cash": "91920.06",
+  "utc": "2026-12-09T15:26:44",
+  "equity": "102194.18",
+  "cash": "86930.01",
   "last_equity": "102225.74",
   "positions": [
     {
@@ -9,18 +9,27 @@
       "qty": "978",
       "side": "long",
       "avg_entry_price": "5.1",
-      "current_price": "5.3994",
-      "unrealized_pl": "292.8132",
-      "unrealized_plpc": "0.05871"
+      "current_price": "5.1701",
+      "unrealized_pl": "68.5578",
+      "unrealized_plpc": "0.01375"
     },
     {
       "symbol": "COGT",
       "qty": "197",
       "side": "long",
       "avg_entry_price": "25.22",
-      "current_price": "26.98",
-      "unrealized_pl": "346.72",
-      "unrealized_plpc": "0.06979"
+      "current_price": "27.05",
+      "unrealized_pl": "360.51",
+      "unrealized_plpc": "0.07256"
+    },
+    {
+      "symbol": "MAMA",
+      "qty": "585",
+      "side": "long",
+      "avg_entry_price": "8.53",
+      "current_price": "8.3401",
+      "unrealized_pl": "-111.0915",
+      "unrealized_plpc": "-0.02226"
     }
   ]
 }
