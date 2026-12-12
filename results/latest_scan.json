@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-12T06:41:38",
+  "generated_utc": "2026-12-12T06:49:30",
   "note": "Paper tracking only. Ideas, not orders.",
   "stocks": [
     {
@@ -351,10 +351,10 @@
     "ZSQR": 2.995
   },
   "crypto_prices": {
-    "BTC/USD": 47548,
-    "ETH/USD": 1457.962,
+    "BTC/USD": 47513.7,
+    "ETH/USD": 1459.966,
     "SOL/USD": 57.87,
-    "XRP/USD": 0.77994,
+    "XRP/USD": 0.78095,
     "DOGE/USD": 0.047662,
     "AVAX/USD": 5.9232,
     "LINK/USD": 7.2693,
