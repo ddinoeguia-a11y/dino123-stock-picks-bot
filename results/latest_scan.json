@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-16T21:52:37",
+  "generated_utc": "2026-12-16T21:57:45",
   "note": "Paper tracking only. Ideas, not orders.",
   "stocks": [
     {
@@ -273,7 +273,7 @@
     "BABA": 82.915,
     "BAC": 44.76,
     "BGLWW": 0.0045,
-    "BZAI": 0.2956,
+    "BZAI": 0.3038,
     "BZAIW": 0.0368,
     "CBRZ": 7.2,
     "COIN": 86.54,
@@ -282,7 +282,7 @@
     "CRACW": 0.0154,
     "CRM": 156.75,
     "CRWV": 46.99,
-    "CSAI": 0.9382,
+    "CSAI": 0.9332,
     "CSTE": 0.1854,
     "CUVL": 5.31,
     "CVNA": 76.74,
@@ -336,7 +336,7 @@
     "PLTR": 182.88,
     "PYPL": 53.69,
     "QCOM": 157.07,
-    "QQQ": 638.97,
+    "QQQ": 640,
     "QUMSR": 0.13,
     "RIOT": 16.735,
     "RIVN": 11.64,
@@ -362,7 +362,7 @@
     "TMCR": 1.94,
     "TQQQ": 45.55,
     "TRIB": 2.02,
-    "TSLA": 365.48,
+    "TSLA": 365.67,
     "TSM": 335.09,
     "UBER": 58.29,
     "UNH": 338.96,
@@ -374,8 +374,8 @@
     "XOM": 146.74
   },
   "crypto_prices": {
-    "BTC/USD": 43995.8,
-    "ETH/USD": 1349.91,
+    "BTC/USD": 43974.822,
+    "ETH/USD": 1350.71,
     "SOL/USD": 53.973,
     "XRP/USD": 0.72941,
     "DOGE/USD": 0.043437,
