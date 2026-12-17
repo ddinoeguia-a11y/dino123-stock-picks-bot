@@ -24,3 +24,7 @@
 {"utc": "2026-12-09T15:15:36", "event": "enter", "symbol": "MAMA", "side": "buy", "qty": 585, "limit": 8.54, "target": 9.27, "stop": 8.15, "strategy": "gapdown_bounce", "order_id": "91ea50ac-3ef0-4e9d-94f4-5e9fa46fa21e"}
 {"utc": "2026-12-09T20:47:11", "event": "close", "symbol": "CIGL", "qty": "978", "unrealized_pl": "-537.9", "reason": "end of day"}
 {"utc": "2026-12-09T20:47:11", "event": "close", "symbol": "COGT", "qty": "197", "unrealized_pl": "189.12", "reason": "end of day"}
+{"utc": "2026-12-17T18:34:40", "event": "enter", "symbol": "SOXS", "side": "buy", "qty": 147, "limit": 33.79, "target": 41.5, "stop": 29.83, "strategy": "gapdown_bounce", "order_id": "de8981a1-6e09-4650-a1fa-b71b16310118"}
+{"utc": "2026-12-17T18:34:40", "event": "enter", "symbol": "SQQQ", "side": "buy", "qty": 119, "limit": 41.82, "target": 44.95, "stop": 40.13, "strategy": "gapdown_bounce", "order_id": "223b0a5b-0e22-4ac1-85dc-067f87ffda18"}
+{"utc": "2026-12-17T18:34:40", "event": "enter", "symbol": "RIOT", "side": "sell", "qty": 284, "limit": 17.56, "target": 16.21, "stop": 18.3, "strategy": "gap_fade", "order_id": "c8df2b99-567a-43b1-82c6-53a800c7ebb1"}
+{"utc": "2026-12-17T18:34:40", "event": "enter", "symbol": "BMNZ", "side": "buy", "qty": 435, "limit": 11.49, "target": 13.28, "stop": 10.56, "strategy": "gapdown_bounce", "order_id": "e9355702-edaf-4cf5-a104-b46048788e68"}
