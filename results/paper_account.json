@@ -1,6 +1,6 @@
 {
-  "utc": "2026-12-22T23:56:45",
-  "equity": "100682.48",
+  "utc": "2026-12-23T00:25:52",
+  "equity": "100801.45",
   "cash": "91125.59",
   "last_equity": "100189.41",
   "positions": [
@@ -9,36 +9,36 @@
       "qty": "435",
       "side": "long",
       "avg_entry_price": "11.26",
-      "current_price": "9.72",
-      "unrealized_pl": "-669.9",
-      "unrealized_plpc": "-0.13677"
+      "current_price": "9.89",
+      "unrealized_pl": "-595.95",
+      "unrealized_plpc": "-0.12167"
     },
     {
       "symbol": "RIOT",
       "qty": "-284",
       "side": "short",
       "avg_entry_price": "17.60507",
-      "current_price": "17.41",
-      "unrealized_pl": "55.39988",
-      "unrealized_plpc": "0.01108"
+      "current_price": "17.4",
+      "unrealized_pl": "58.23988",
+      "unrealized_plpc": "0.01165"
     },
     {
       "symbol": "SOXS",
       "qty": "147",
       "side": "long",
       "avg_entry_price": "33.79",
-      "current_price": "37.14",
-      "unrealized_pl": "492.45",
-      "unrealized_plpc": "0.09914"
+      "current_price": "37.2893",
+      "unrealized_pl": "514.3971",
+      "unrealized_plpc": "0.10356"
     },
     {
       "symbol": "SQQQ",
       "qty": "119",
       "side": "long",
       "avg_entry_price": "41.81",
-      "current_price": "40.45",
-      "unrealized_pl": "-161.84",
-      "unrealized_plpc": "-0.03253"
+      "current_price": "40.62",
+      "unrealized_pl": "-141.61",
+      "unrealized_plpc": "-0.02846"
     }
   ]
 }
