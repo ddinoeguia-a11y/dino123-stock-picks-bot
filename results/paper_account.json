@@ -1,6 +1,6 @@
 {
-  "utc": "2026-12-23T23:51:05",
-  "equity": "100019.33",
+  "utc": "2026-12-23T23:51:56",
+  "equity": "100030.94",
   "cash": "91125.59",
   "last_equity": "101090.53",
   "positions": [
@@ -27,18 +27,18 @@
       "qty": "147",
       "side": "long",
       "avg_entry_price": "33.79",
-      "current_price": "35.68",
-      "unrealized_pl": "277.83",
-      "unrealized_plpc": "0.05593"
+      "current_price": "35.7347",
+      "unrealized_pl": "285.8709",
+      "unrealized_plpc": "0.05755"
     },
     {
       "symbol": "SQQQ",
       "qty": "119",
       "side": "long",
       "avg_entry_price": "41.81",
-      "current_price": "38.43",
-      "unrealized_pl": "-402.22",
-      "unrealized_plpc": "-0.08084"
+      "current_price": "38.46",
+      "unrealized_pl": "-398.65",
+      "unrealized_plpc": "-0.08012"
     }
   ]
 }
