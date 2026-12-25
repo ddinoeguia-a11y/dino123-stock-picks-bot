@@ -1,8 +1,8 @@
 {
-  "utc": "2026-12-24T23:46:29",
-  "equity": "99954.68",
+  "utc": "2026-12-25T19:24:42",
+  "equity": "99909.62",
   "cash": "91125.59",
-  "last_equity": "100042.18",
+  "last_equity": "99909.62",
   "positions": [
     {
       "symbol": "BMNZ",
@@ -18,9 +18,9 @@
       "qty": "-284",
       "side": "short",
       "avg_entry_price": "17.60507",
-      "current_price": "17.53",
-      "unrealized_pl": "21.31988",
-      "unrealized_plpc": "0.00426"
+      "current_price": "17.63",
+      "unrealized_pl": "-7.08012",
+      "unrealized_plpc": "-0.00142"
     },
     {
       "symbol": "SOXS",
@@ -36,9 +36,9 @@
       "qty": "119",
       "side": "long",
       "avg_entry_price": "41.81",
-      "current_price": "38.23",
-      "unrealized_pl": "-426.02",
-      "unrealized_plpc": "-0.08563"
+      "current_price": "38.09",
+      "unrealized_pl": "-442.68",
+      "unrealized_plpc": "-0.08897"
     }
   ]
 }
