@@ -28,3 +28,7 @@
 {"utc": "2026-12-17T18:34:40", "event": "enter", "symbol": "SQQQ", "side": "buy", "qty": 119, "limit": 41.82, "target": 44.95, "stop": 40.13, "strategy": "gapdown_bounce", "order_id": "223b0a5b-0e22-4ac1-85dc-067f87ffda18"}
 {"utc": "2026-12-17T18:34:40", "event": "enter", "symbol": "RIOT", "side": "sell", "qty": 284, "limit": 17.56, "target": 16.21, "stop": 18.3, "strategy": "gap_fade", "order_id": "c8df2b99-567a-43b1-82c6-53a800c7ebb1"}
 {"utc": "2026-12-17T18:34:40", "event": "enter", "symbol": "BMNZ", "side": "buy", "qty": 435, "limit": 11.49, "target": 13.28, "stop": 10.56, "strategy": "gapdown_bounce", "order_id": "e9355702-edaf-4cf5-a104-b46048788e68"}
+{"utc": "2026-12-29T20:55:02", "event": "close", "symbol": "BMNZ", "qty": "435", "unrealized_pl": "-513.3", "reason": "end of day"}
+{"utc": "2026-12-29T20:55:02", "event": "close", "symbol": "RIOT", "qty": "-284", "unrealized_pl": "-59.62012", "reason": "end of day"}
+{"utc": "2026-12-29T20:55:02", "event": "close", "symbol": "SOXS", "qty": "147", "unrealized_pl": "671.79", "reason": "end of day"}
+{"utc": "2026-12-29T20:55:02", "event": "close", "symbol": "SQQQ", "qty": "119", "unrealized_pl": "-306.0918", "reason": "end of day"}
