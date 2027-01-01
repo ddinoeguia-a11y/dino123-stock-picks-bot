@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2027-01-01T01:40:15",
+  "generated_utc": "2027-01-01T20:57:56",
   "note": "Paper tracking only. Ideas, not orders.",
   "stocks": [
     {
@@ -202,13 +202,13 @@
     "ZEOWW": 0.0261
   },
   "crypto_prices": {
-    "BTC/USD": 49100,
-    "ETH/USD": 1593.49,
-    "SOL/USD": 59.5022,
-    "XRP/USD": 0.7389,
-    "DOGE/USD": 0.04627,
-    "AVAX/USD": 5.5247,
-    "LINK/USD": 7.388,
-    "LTC/USD": 39.8363
+    "BTC/USD": 48775.153,
+    "ETH/USD": 1600.37,
+    "SOL/USD": 60.73,
+    "XRP/USD": 0.747335,
+    "DOGE/USD": 0.04623,
+    "AVAX/USD": 5.632,
+    "LINK/USD": 7.5081,
+    "LTC/USD": 39.8588
   }
 }
