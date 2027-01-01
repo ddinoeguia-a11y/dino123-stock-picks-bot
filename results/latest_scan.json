@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2027-01-01T20:57:56",
+  "generated_utc": "2027-01-01T21:03:32",
   "note": "Paper tracking only. Ideas, not orders.",
   "stocks": [
     {
@@ -202,7 +202,7 @@
     "ZEOWW": 0.0261
   },
   "crypto_prices": {
-    "BTC/USD": 48775.153,
+    "BTC/USD": 48728.4,
     "ETH/USD": 1600.37,
     "SOL/USD": 60.73,
     "XRP/USD": 0.747335,
